@@ -1,5 +1,5 @@
 # dbot
 
-My Private Bot for Discord
+A personal Discord bot playground for trying out features. The Node.js packages are organized as npm workspaces.
 
-implement any random feauchers for testing
+This is an experimental project, not a production bot distribution.
